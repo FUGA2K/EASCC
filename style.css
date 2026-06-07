@@ -1,0 +1,11 @@
+
+body{font-family:Arial,sans-serif;background:#0f3b1f;color:#fff;margin:0}
+header{background:#123d24;padding:30px;text-align:center}
+nav{background:#0a2915;padding:10px;text-align:center}
+nav a{color:#d4af37;margin:0 15px;text-decoration:none;font-weight:bold}
+main{padding:20px;max-width:1000px;margin:auto}
+.card{background:#174d2b;padding:15px;border-radius:10px;margin:15px 0}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ccc;padding:8px;background:white;color:black}
+h1,h2{color:#d4af37}
+footer{text-align:center;padding:20px}
